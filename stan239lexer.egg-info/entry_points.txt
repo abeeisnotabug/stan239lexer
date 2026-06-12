@@ -1,0 +1,2 @@
+[pygments.lexers]
+stan239 = stan239lexer:Stan239Lexer

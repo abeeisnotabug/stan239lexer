@@ -1,0 +1,8 @@
+setup.py
+stan239lexer/__init__.py
+stan239lexer/lexer.py
+stan239lexer.egg-info/PKG-INFO
+stan239lexer.egg-info/SOURCES.txt
+stan239lexer.egg-info/dependency_links.txt
+stan239lexer.egg-info/entry_points.txt
+stan239lexer.egg-info/top_level.txt
