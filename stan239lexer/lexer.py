@@ -214,6 +214,9 @@ class Stan239Lexer(RegexLexer):
         "normal_rng",
         "bernoulli_rng",
         "poisson_rng",
+        
+        # solvers and integrators
+        "integrate_1d"
     )
 
     tokens = {
